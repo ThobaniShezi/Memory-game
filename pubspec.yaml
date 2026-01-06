@@ -1,0 +1,46 @@
+name: memory_game
+description: "A professional Memory Game built with Flutter."
+publish_to: 'none' # Prevent accidental publishing
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Flip card for memory game
+  flip_card: ^0.7.0
+
+  # AdMob integration
+  google_mobile_ads: ^7.0.0
+
+  # Local storage for high score
+  shared_preferences: ^2.1.1
+
+  # Sound effects
+  audioplayers: ^6.5.1
+
+  # Cupertino icons
+  cupertino_icons: ^1.0.8
+
+  confetti: ^0.7.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    # Company logo
+    - assets/logo.png
+
+    # Sound effects
+    - assets/sounds/flip.mp3
+    - assets/sounds/match.mp3
+    - assets/sounds/win.mp3
